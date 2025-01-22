@@ -5,5 +5,5 @@
 |Ville Ailunka|         |                 
 |Jere Jacklin|         |                
 |Tommi Jokinen|         |                   
-|Jonu Kemppainen|         |                               
+|Joni Kemppainen|         |                               
 |Evaluation mode |      |                   
