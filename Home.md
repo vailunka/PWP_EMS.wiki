@@ -1,7 +1,7 @@
 |**Programmable Web Project** <br/>   *Spring 2025*||
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
-|**Project title** |    |                       
+|**Event Management System** |    |                       
 |Ville Ailunka|         |                 
 |Jere Jacklin|         |                
 |Tommi Jokinen|         |                   
