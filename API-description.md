@@ -62,6 +62,19 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: *Write your description here*
 
+Purpose:
+The goal is to provide a centralized and structured platform for managing event-related data. This system ensures all events are stored in one place, allowing users to easily access and interact with event information.
+
+For attendees: Simply input a date and location to view all events happening at a specific time and place.
+For event creators: Submit your event details once, eliminating the need to post or manage it across multiple platforms.
+
+Main Functionalities:
+The system provides core CRUD operations for event management. Users can create new events by adding key details such as the title, description, date, and location. Retrieval functionality allows users to search for events based on specific filters like date, location, or keywords. Existing events can be updated to reflect any changes in details, and events that are no longer relevant can be deleted to maintain a clean database.
+
+Additionally, the broader ecosystem of the system includes frontend applications for web and mobile interfaces, an authentication service to manage user accounts and access controls, and a notification service for sending reminders and updates via email, SMS, or push notifications. Optional payment services handle ticket purchases or paid registrations, while third-party integrations enable seamless connections to external platforms like social media or calendar synchronization.
+
+
+
 ---
 
 
