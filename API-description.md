@@ -62,7 +62,7 @@ A really short version of an overview for the RESTful Web API could be:
 
 :pencil2: *Write your description here*
 
-Purpose:
+**Purpose:**
 The goal is to provide a centralized and structured platform for managing event-related data. This system ensures all events are stored in one place, allowing users to easily access and interact with event information.
 
 For attendees: Simply input a date and location to view all events happening at a specific time and place.
