@@ -66,6 +66,7 @@ Purpose:
 The goal is to provide a centralized and structured platform for managing event-related data. This system ensures all events are stored in one place, allowing users to easily access and interact with event information.
 
 For attendees: Simply input a date and location to view all events happening at a specific time and place.
+
 For event creators: Submit your event details once, eliminating the need to post or manage it across multiple platforms.
 
 Main Functionalities:
