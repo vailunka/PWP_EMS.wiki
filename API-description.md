@@ -123,10 +123,13 @@ The main concept is event, which represents an occurrence happening at a specifi
 **3. Location**
 - Hosts Multiple Events: A location can host multiple events (1-to-many relationship with Event).
 
-**4. Category**
+**4. Time/date**
+- Event can have one time/date. A date can have multiple events (1-to-many relationship with Event).
+
+**5. Category**
 - Includes Multiple Events: A category can include multiple events (1-to-many relationship with Event).
 
-**5. RSVP**
+**6. RSVP**
 - Connects Users to Events: An RSVP represents a user's response to an event (many-to-1 relationship with Event and many-to-1 relationship with User).
 
 
