@@ -133,7 +133,7 @@ The main concept is event, which represents an occurrence happening at a specifi
 - Connects Users to Events: An RSVP represents a user's response to an event (many-to-1 relationship with Event and many-to-1 relationship with User).
 
 
-
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/Relationships.png)
 
 
 
@@ -154,6 +154,11 @@ Describe at least one client and one service that could use your Web API. You mu
 ---
 
 :pencil2: *Write your text here*
+
+Client: One client could be example visitoulu.fi where is page for events, so site could you use our API to find out what events are happening in city in certain time.
+
+Service:
+Enables local sports clubs to announce their home games, manage RSVPs, and send notifications to fans about game schedules and updates. The platform uses the Web API to create events by sending game details, such as date, time, teams, and location, through the Event endpoint.
 
 
 
