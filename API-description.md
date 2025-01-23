@@ -195,6 +195,7 @@ Eventbrite is a similar API that what we are doing this project. It can be justi
 :pencil2: *Write your text here*
 
 AI Used for formatting text.
+
 ---
 
 
