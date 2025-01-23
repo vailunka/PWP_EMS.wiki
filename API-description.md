@@ -120,6 +120,14 @@ The main concept is event, which represents an occurrence happening at a specifi
 - Can Receive Notifications: A user can receive multiple notifications related to events (1-to-many relationship with Notification).
 - Has Event History: A user has a history of events they have created, attended, or marked as favorites (many-to-many relationship with Event).
 
+**3. Location**
+- Hosts Multiple Events: A location can host multiple events (1-to-many relationship with Event).
+
+**4. Category**
+- Includes Multiple Events: A category can include multiple events (1-to-many relationship with Event).
+
+**5. RSVP**
+- Connects Users to Events: An RSVP represents a user's response to an event (many-to-1 relationship with Event and many-to-1 relationship with User).
 
 
 
