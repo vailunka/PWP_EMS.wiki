@@ -105,6 +105,18 @@ This section is important because it outlines the concepts that you will later i
 
 :pencil2: *Write your text here and draw the diagram*
 
+The main concept is event, which represents an occurrence happening at a specific time and location. Each event has information such as a title, description, date, time, location, organizer, category, and tags. These are related to event but not each other.
+
+1. Event
+- Has a Location: An event is held at a specific location (1-to-1 relationship with Location).
+- Belongs to Categories: An event can belong to one or more categories (many-to-many relationship with Category).
+- Has an Organizer: An event has an organizer (1-to-many relationship with User; a user can organize multiple events).
+- Can have Multiple RSVPs: Multiple users can RSVP to an event (1-to-many relationship with RSVP).
+- Send Notifications: An event can have related notifications (1-to-many relationship with Notification).
+
+
+
+
 
 
 ---
