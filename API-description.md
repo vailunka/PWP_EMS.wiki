@@ -182,6 +182,8 @@ The purpose of this task is to get more familiar with what an API is. This will 
 
 :pencil2: *Write your text here*
 
+Eventbrite is a similar API that what we are doing this project. It can be justified as CRUD REST API. The core operations performed by the API revolve around creating, reading, updating, and deleting event data, which is the essence of CRUD operations. The Eventbrite API follows the principles of REST. It uses standard HTTP methods, stateless communication, and resource-based URLs. Eventbrite website uses their API.
+
 ---
 
 ## Use of AI
@@ -189,7 +191,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
-
+AI Used for formatting text.
 ---
 
 
