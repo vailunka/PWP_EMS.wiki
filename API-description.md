@@ -191,6 +191,9 @@ Eventbrite is a similar API that what we are doing this project. It can be justi
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+
+:pencil2: *Write your text here*
+
 AI Used for formatting text.
 ---
 
