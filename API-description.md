@@ -202,7 +202,7 @@ AI Used for formatting text.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|daf|fdaf|fdaf| 
+|Plan, research & write| Ville Ailunka|3| 
 |||| 
 |||| 
 |||| 
