@@ -203,7 +203,7 @@ AI Used for formatting text.
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Plan, research & write| Ville Ailunka|3| 
-|||| 
-|||| 
-|||| 
+|Plan, research|Tommi Jokinen|1| 
+|Plan, research|Jere Jacklin|1| 
+|Plan, research|Joni Kemppainen|1| 
 |||| 
