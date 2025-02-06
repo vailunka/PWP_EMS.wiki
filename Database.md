@@ -83,8 +83,15 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 ||||||| 
-||||||| 
-||||||| 
+| `id`          | `Integer`      | Primary Key, Auto Increment  | Unique event ID      | Unique, Not Null             | Primary Key                      |
+| `name`        | `String(128)`  | Not Null                     | Event name          | Required, Max length 128     | None                             |
+| `location`    | `String(128)`  | Not Null                     | Event location      | Required, Max length 128     | None                             |
+| `time`        | `DateTime`     | Not Null                     | Event date & time   | Required                     | None                             |
+| `description` | `String(2048)` | None                          | Event details       | Max length 2048              | None                             |
+| `participants`| `JSON`         | Can store multiple values    | List of participants | Stores JSON structure        | Foreign Key (`user.id`) (Optional) |
+| `organizer`   | `String(128)`  | None                          | Event organizer     | Max length 128               | None                             |
+| `category`    | `JSON`         | Can store multiple values    | Event categories    | Stores JSON structure        | None                             |
+| `tags`        | `JSON`         | Can store multiple values    | Keywords for search | Stores JSON structure        | None                             | 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
