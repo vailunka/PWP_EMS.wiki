@@ -110,8 +110,8 @@ EventParticipants table:
 | **Name**         | **Type**       | **Restrictions**             | **Description**      | **Characteristics**        | **Links**      |
 |:---------------:|:-------------:|:---------------------------:|:-------------------:|:-------------------------:|:-------------:|
 | `id`           | `Integer`      | Primary Key, Auto Increment | Unique user ID      | Unique, Not Null          | Primary Key   |
-| `user_id`      | `Integer`      | -  | User ID                | ID of user          | -                         | Foreign key(`users.id`)  |
-| `event_id`      | `Integer`      | -  | Event ID                | ID of event          | -                      | Foreign key(`events.id`)  |
+| `user_id`      | `Integer`      |            -                | User ID              |         -                | Foreign key(`users.id`)  |
+| `event_id`      | `Integer`      | -                          | Event ID            |           -               | Foreign key(`events.id`)  |
 
 
 
