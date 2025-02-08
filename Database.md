@@ -88,12 +88,11 @@ Event table:
 | `name`        | `String(128)`  | Not Null                     | Event name          | Required, Max length 128     | None  |
 | `location`    | `String(128)`  | Not Null                     | Event location      | Required, Max length 128     | None                             |
 | `time`        | `DateTime`     | Not Null                     | Event date & time   | Required                     | None                             |
-| `description` | `String(2048)` | None                          | Event details       | Max length 2048              | None                             |
-| `participants`| `JSON`         | Can store multiple values    | List of participants | Stores JSON structure        | Foreign Key (`user.id`) (Optional) |
-| `organizer`   | `String(128)`  | None                          | Event organizer     | Max length 128               | None                             |
+| `description` | `String(2048)` | None                          | Event details       | Max length 2048              | None                            |
+| `organizer`   | `String(128)`  | None                          | Event organizer     | Max length 128               | None                            |
 | `category`    | `JSON`         | Can store multiple values    | Event categories    | Stores JSON structure        | None                             |
 | `tags`        | `JSON`         | Can store multiple values    | Keywords for search | Stores JSON structure        | None                             |
-
+| `users`      | `Relationship` |              -              | Users that attend event | Optional, list  | event.users        |
 
 User table:
 
@@ -103,7 +102,7 @@ User table:
 | `name`         | `String(128)`  | Not Null                    | User's full name    | Required, Max length 128  | None          |
 | `email`        | `String(128)`  | Not Null                    | User's email        | Required, Unique, Max length 128 | None  |
 | `phone_number` | `String(128)`  | Nullable                    | User's phone number | Optional, Max length 128  | None          |
-| `events`       | `Relationship` |              -              | Events that User attends | Optional, list  | event.users        |
+| `events`       | `Relationship` |              -              | Events that User attends | Optional, list  | user.events         |
  
 
 EventParticipants table:
