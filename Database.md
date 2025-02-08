@@ -79,6 +79,8 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 
 :pencil2: *The table can have the following structure*
 
+Event table:
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
@@ -93,16 +95,23 @@ For this section you can use a visual tool to generate a diagram. Be sure that t
 | `tags`        | `JSON`         | Can store multiple values    | Keywords for search | Stores JSON structure        | None                             |
 
 
-Users Database
+User table:
 
 | **Name**         | **Type**       | **Restrictions**             | **Description**      | **Characteristics**        | **Links**      |
 |:---------------:|:-------------:|:---------------------------:|:-------------------:|:-------------------------:|:-------------:|
 | `id`           | `Integer`      | Primary Key, Auto Increment | Unique user ID      | Unique, Not Null          | Primary Key   |
 | `name`         | `String(128)`  | Not Null                    | User's full name    | Required, Max length 128  | None          |
 | `email`        | `String(128)`  | Not Null                    | User's email        | Required, Unique, Max length 128 | None  |
-| `phone_number` | `String(128)`  | Nullable                     | User's phone number | Optional, Max length 128  | None          |
+| `phone_number` | `String(128)`  | Nullable                    | User's phone number | Optional, Max length 128  | None          |
+| `events`       | `Relationship` |              -              | Events that User attends | Optional, list  | event.users        |
  
 
+EventParticipants table:
+| **Name**         | **Type**       | **Restrictions**             | **Description**      | **Characteristics**        | **Links**      |
+|:---------------:|:-------------:|:---------------------------:|:-------------------:|:-------------------------:|:-------------:|
+| `id`           | `Integer`      | Primary Key, Auto Increment | Unique user ID      | Unique, Not Null          | Primary Key   |
+| `user_id`      | `Integer`      | -  | User ID                | ID of user          | -                         | Foreign key(`users.id`)  |
+| `event_id`      | `Integer`      | -  | Event ID                | ID of event          | -                      | Foreign key(`events.id`)  |
 
 
 
