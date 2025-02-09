@@ -164,8 +164,7 @@ EventParticipants table:
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||Ville Ailunka|| 
+||Tommi Jokinen|| 
+|Coding, Writing, Research|Jere Jacklin|7| 
+||Joni Kemppainen|| 
