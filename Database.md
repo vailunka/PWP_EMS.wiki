@@ -165,6 +165,6 @@ EventParticipants table:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Coding, Writing, Research|Ville Ailunka|5| 
-||Tommi Jokinen|| 
+|Writing, Research|Tommi Jokinen|3| 
 |Coding, Writing, Research|Jere Jacklin|7| 
 ||Joni Kemppainen|| 
