@@ -167,4 +167,4 @@ EventParticipants table:
 |Coding, Writing, Research|Ville Ailunka|5| 
 |Writing, Research|Tommi Jokinen|3| 
 |Coding, Writing, Research|Jere Jacklin|7| 
-||Joni Kemppainen|| 
+|Writing, Research|Joni Kemppainen|3| 
