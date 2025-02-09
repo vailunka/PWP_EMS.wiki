@@ -92,7 +92,7 @@ Event table:
 | `organizer`   | `String(128)`  | None                          | Event organizer     | Max length 128               | None                            |
 | `category`    | `JSON`         | Can store multiple values    | Event categories    | Stores JSON structure        | None                             |
 | `tags`        | `JSON`         | Can store multiple values    | Keywords for search | Stores JSON structure        | None                             |
-| `users`      | `Relationship` |              -              | Users that attend event | Optional, list  | event.users        |
+| `users`      | `Relationship` |              None             | Users that attend event | Optional, list  | User.events        |
 
 User table:
 
@@ -102,15 +102,15 @@ User table:
 | `name`         | `String(128)`  | Not Null                    | User's full name    | Required, Max length 128  | None          |
 | `email`        | `String(128)`  | Not Null                    | User's email        | Required, Unique, Max length 128 | None  |
 | `phone_number` | `String(128)`  | Nullable                    | User's phone number | Optional, Max length 128  | None          |
-| `events`       | `Relationship` |              -              | Events that User attends | Optional, list  | user.events         |
+| `events`       | `Relationship` |              None           | Events that User attends | Optional, list  | Event.users         |
  
 
 EventParticipants table:
 | **Name**         | **Type**       | **Restrictions**             | **Description**      | **Characteristics**        | **Links**      |
 |:---------------:|:-------------:|:---------------------------:|:-------------------:|:-------------------------:|:-------------:|
 | `id`           | `Integer`      | Primary Key, Auto Increment | Unique user ID      | Unique, Not Null          | Primary Key   |
-| `user_id`      | `Integer`      |            -                | User ID              |         -                | Foreign key(`users.id`)  |
-| `event_id`      | `Integer`      | -                          | Event ID            |           -               | Foreign key(`events.id`)  |
+| `user_id`      | `Integer`      |          None               | User ID              |      None                | Foreign key(`users.id`)  |
+| `event_id`      | `Integer`      | None                          | Event ID            |        None               | Foreign key(`events.id`)  |
 
 
 
