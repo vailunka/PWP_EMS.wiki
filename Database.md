@@ -113,7 +113,7 @@ EventParticipants table:
 | `event_id`      | `Integer`      | None                          | Event ID            |        None               | Foreign key(`events.id`)  |
 
 
-![databases](https://github.com/vailunka/PWP_EMS/blob/main/image/databases.png)
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/databases.PNG)
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
