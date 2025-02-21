@@ -92,7 +92,7 @@ Event table:
 | `organizer`   | `String(128)`  | None                          | Event organizer     | Max length 128               | None                            |
 | `category`    | `JSON`         | Can store multiple values    | Event categories    | Stores JSON structure        | None                             |
 | `tags`        | `JSON`         | Can store multiple values    | Keywords for search | Stores JSON structure        | None                             |
-| `users`      | `Relationship` |              None             | Users that attend event | Optional, list  | User.events        |
+
 
 User table:
 
@@ -102,7 +102,7 @@ User table:
 | `name`         | `String(128)`  | Not Null                    | User's full name    | Required, Max length 128  | None          |
 | `email`        | `String(128)`  | Not Null                    | User's email        | Required, Unique, Max length 128 | None  |
 | `phone_number` | `String(128)`  | Nullable                    | User's phone number | Optional, Max length 128  | None          |
-| `events`       | `Relationship` |              None           | Events that User attends | Optional, list  | Event.users         |
+
  
 
 EventParticipants table:
