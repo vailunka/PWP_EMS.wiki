@@ -248,7 +248,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |:------: |:----------:|:----------------:|
 |||| 
 |||| 
-|||| 
+|Database and Event endpoint testing|Tommi Jokinen|9h| 
 |||| 
 
 
