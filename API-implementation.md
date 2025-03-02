@@ -155,7 +155,7 @@ Explain briefly how your API meets REST principles. Focus specially in these thr
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: In our API we have 5 distinct resources (UserItem, UserCollection, EventItem, EventCollection, UserEvents). Each resource of the API is uniquely identifiable via the URL which ensures addressability. Our API follows the RESTful conventions by using HTTP methods to interact with different resources, ensuring consistency with each endpoint -- and also creating a uniform inteface. Each request in our API is independent, meaning that they contain all the necessary information in themselves -- ensuring statelessness.
 
 ---
 
