@@ -56,11 +56,11 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|User Item             |  /api/<user:user>/", "/api/users/<user:user>/"|                      |                      |             |
+|User Item             |  /api/<user:user>/", "/api/users/<user:user>/"|Return user, create and delete user|GET, PUT, DELETE|             |
 |User Collection       |/api/users/|Return all the users |GET, POST|             |
 |User Events           | "/api/users/<user:user>/events/"|Return users attended or organized events|GET                     |             |
-|Event Item            |/api/events/<event:event>/|                      |                      |             |
-|Event Collection      |/api/events/|                      |                      |             |
+|Event Item            |/api/events/<event:event>/|Creating events|GET, PUT, DELETE|             |
+|Event Collection      |/api/events/|Return all the events|GET, POST |             |
 ---
 
 ## Basic implementation
