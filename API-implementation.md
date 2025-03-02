@@ -261,6 +261,6 @@ Explain your authentication scheme here. Describe the authentication requirement
 |User endpoint testing, fixing bugs found in testing, linter|Ville Ailunka|10h| 
 |Database implementation, Writing, Research|Jere Jacklin|13h| 
 |Database and Event endpoint testing|Tommi Jokinen|9h| 
-|||| 
+|Database implementation, Writing|Joni Kemppainen|9h| 
 
 
