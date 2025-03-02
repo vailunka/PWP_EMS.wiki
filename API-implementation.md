@@ -201,7 +201,7 @@ Write a short description of your JSON schemas, including key decision making fo
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: The JSON schemas we use in our project include *Event* and *User* schemas. The validation process ensures that the required fields and the data types are provided and defined correctly. The key decisions for choosing how to validate each fields is based on how we process the provided data. We assume that if the provided data is validated correctly, we can e.g. use different methods of different data types without having to worry about it later in the code structure. This is why JSON schemas are essential for the stability and robustness of the API.
 
 ---
 
