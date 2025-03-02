@@ -57,7 +57,7 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |User Item             |              |                      |                      |             |
-|User Collection       |              |                      |                      |             |
+|User Collection       |/api/users/      |                      |                      |             |
 |User Events           |              |                      |                      |             |
 |Event Item            |              |                      |                      |             |
 |Event Collection      |              |                      |                      |             |
