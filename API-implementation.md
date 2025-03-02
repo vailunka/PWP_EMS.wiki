@@ -56,9 +56,11 @@ A list of all resourcess. Each resource should include its URL, a short descript
 
 |  Resource name       | Resource url | Resource description | Supported Methods    | Implemented |
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
-|Resource Name 1       |              |                      |                      |             |
-|Resource Name 2       |              |                      |                      |             |
-
+|User Item             |              |                      |                      |             |
+|User Collection       |              |                      |                      |             |
+|User Events           |              |                      |                      |             |
+|Event Item            |              |                      |                      |             |
+|Event Collection      |              |                      |                      |             |
 ---
 
 ## Basic implementation
