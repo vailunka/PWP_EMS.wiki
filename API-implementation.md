@@ -250,7 +250,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Ville Ailunka|User endpoint testing, fixing bugs found in testing, linter |10h| 
 |||| 
 |Database and Event endpoint testing|Tommi Jokinen|9h| 
 |||| 
