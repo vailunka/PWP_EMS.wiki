@@ -184,7 +184,15 @@ Write a short rationale of how URL converters are used, including your thoughts 
 
 ---
 
-:pencil2: *Write your text here*
+:pencil2: URL converters are used to turn Python objects into strings (for URIs) and vice-versa. In our implementation, the following URLs are used for different resources:
+
+- `/api/users/` --> UserCollection
+- `/api/<user:user>/` and `/api/users/<user:user>/` --> UserItem (Uses the UserConverter)
+- `/api/<user:user>/events/` and `/api/users/<user:user>/events/` --> UserEvents (Uses the UserConverter, doesn't use EventConverter because individual events can be queried separately)
+- `/api/events/` --> EventCollection
+- `/api/events/<event:event>/` --> EventItem (Uses the EventConverter)
+
+Any resource requiring containing a specific User/Event requires a converter to maintain addressability. UserEvents has two collections of events related to the user: attended events and organized events. Because these are collections, we decided to not make a distinct endpoint for it but instead query the specific information later if needed.
 
 ---
 
@@ -250,8 +258,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Ville Ailunka|User endpoint testing, fixing bugs found in testing, linter |10h| 
-|||| 
+|User endpoint testing, fixing bugs found in testing, linter|Ville Ailunka|10h| 
+|Database implementation, Writing, Research|Jere Jacklin|13h| 
 |Database and Event endpoint testing|Tommi Jokinen|9h| 
 |||| 
 
