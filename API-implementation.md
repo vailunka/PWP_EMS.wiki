@@ -251,7 +251,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how.
+We used DeepSeek to ask why some lines of code weren't covered during the tests and then we fixed those lines ourselves. Most of the time, the suggestions made by DeepSeek to fix the test coverage were redundant so they were mostly ignored. Small tweaks to the request parameters fixed the issues.
 
 ---
 
@@ -259,7 +260,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |User endpoint testing, fixing bugs found in testing, linter|Ville Ailunka|10h| 
-|Database implementation, Writing, Research|Jere Jacklin|13h| 
+|Database implementation, Writing, Research|Jere Jacklin|16h| 
 |Database and Event endpoint testing|Tommi Jokinen|9h| 
 |Database implementation, Writing|Joni Kemppainen|9h| 
 
