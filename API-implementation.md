@@ -252,6 +252,7 @@ Explain your authentication scheme here. Describe the authentication requirement
 ---
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how.
+
 We used DeepSeek to ask why some lines of code weren't covered during the tests and then we fixed those lines ourselves. Most of the time, the suggestions made by DeepSeek to fix the test coverage were redundant so they were mostly ignored. Small tweaks to the request parameters fixed the issues.
 
 ---
