@@ -194,6 +194,6 @@ For all resources you must cover:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |||| 
-|||| 
+| Documentation | Joni Kemppainen | 1h | 
 |||| 
 |||| 
