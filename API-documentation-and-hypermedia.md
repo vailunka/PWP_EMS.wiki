@@ -195,5 +195,5 @@ For all resources you must cover:
 |:------: |:----------:|:----------------:|
 |||| 
 | Documentation | Joni Kemppainen | 1h | 
-|||| 
+| Documentation | Ville Ailunka | 1h | 
 |||| 
