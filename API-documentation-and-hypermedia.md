@@ -177,7 +177,7 @@ For all resources you must cover:
 ---
 
 
-:pencil2: <em>Put the link to your API documentation here</em>
+:pencil2: http://localhost:8080/api/ui/
 
 
 ---
@@ -186,14 +186,16 @@ For all resources you must cover:
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how.
+
+The YAML file was initially created with AI and then modified and errors were fixed by hand.
 
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+| Documentation | Jere Jacklin | 1h | 
 | Documentation | Joni Kemppainen | 1h | 
 | Documentation | Ville Ailunka | 1h | 
-|||| 
+| Documentation | Tommi Jokinen | 1h | 
