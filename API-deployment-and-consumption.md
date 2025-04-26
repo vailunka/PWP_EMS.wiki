@@ -145,7 +145,7 @@ You must also state what is the functionality provided by the RESTful API used b
 
 <bloquote>
 Draw the screen workflow of your client (which are the possible screens that you can access from one specific screen?)
-![](https://github.com/vailunka/PWP_EMS/blob/main/image/screen_workflow.png)
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/Relationships.png)
 
 </bloquote>
 
