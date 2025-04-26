@@ -88,6 +88,10 @@ Create Event
 View User Events
 ➔ Fetch a list of events that the user has organized and attended.
 
+Search Events
+➔ Search events with name of event
+
+
 ---
 
 ### Functional requirements
