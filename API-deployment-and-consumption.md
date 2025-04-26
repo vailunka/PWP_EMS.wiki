@@ -64,6 +64,29 @@ You must provide a description of the application. You must clarify which are th
 
 ---
 :pencil2: *Write here your application description*
+EMS is a desktop application designed to help users easily organize, manage, and participate in events. The main goals of the application are to allow users to create and manage their own events, view the events they organize and attend.
+
+Functionalities:
+User Registration
+➔ Create a new user account with name, email, and phone number.
+
+User Login / Authentication
+➔ Log in a user and issue a personal API key for authorization.
+
+Get User Profile Information
+➔ Retrieve the currently logged-in user's details.
+
+Update User Profile
+➔ Modify existing user information (name, email, phone).
+
+Delete User
+➔ Remove a user account permanently from the system.
+
+Create Event
+➔ Create a new event with fields like name, location, time, description, categories, and tags.
+
+View User Events
+➔ Fetch a list of events that the user has organized and attended.
 
 ---
 
@@ -100,7 +123,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 <bloquote>
 Draw a diagram of the client layout. Students can use any software they want to do the sketching. For more professional-like design, students can use any wireframing tool available in Internet. Some of them can be found from <a href="https://www.hostinger.com/tutorials/best-wireframing-tools">https://www.hostinger.com/tutorials/best-wireframing-tools</a>. <a href="http://pencil.evolus.vn/Default.html">Pencil </a>is free, open source and easy to use. Other options are Visio and Balsamiq (you need a license). You can also create the UI using a paper and a pencil and scan the resulting drawing.
 </bloquote>
-
+You must also state what is the functionality provided by the RESTful API used by this application.
 </details>
 
 ---
