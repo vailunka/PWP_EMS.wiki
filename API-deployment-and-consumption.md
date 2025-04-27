@@ -319,7 +319,7 @@ List all components you are using and a description of the role and functionalit
 
 ---
 
-:pencil2: *Add your text here*
+We made a Docker image of our application and deployed it with CSC's Rahti service. Inside Rahti we have two pods: our actual application and MySQL. We use Gunicorn as out HTTP server. 
 
 ---
 
@@ -366,7 +366,7 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 Since caching and authentication (user & admin) was added in this deliverable, it created many difficulties with the previous implementation. All of the tests required some changes due to authentication. The `user_and_event_tests.py` was modified with the help of AI cut short the time of debugging tests that require authentication. Note that the tests do not use the client and the correct way to test the system would be to send commands through the client and not directly to the API.
 
-In addition to changes in the tests, the implementation debugging happened with the help of AI. There were some difficulties with authentication once again and using AI for that helped cut short the time required.
+In addition to changes in the tests, the implementation debugging happened with the help of AI. There were some difficulties with authentication once again and using AI for that helped cut short the time required. AI was also used for debugging some problems with the Rahti deployment.
 
 ---
 
@@ -375,6 +375,6 @@ In addition to changes in the tests, the implementation debugging happened with 
 |:------: |:----------:|:----------------:|
 |Client implementation, API modification & implementation, test modification, writing this wiki entry|Jere Jacklin|25 hours| 
 |Deployment configuration & deployment testing|Joni Kemppainen|10 hours| 
-|||| 
+|Deployment creation & configuration & routing & testing, Dockerfile and .yaml writing|Tommi Jokinen|15 hours| 
 |||| 
 |||| 
