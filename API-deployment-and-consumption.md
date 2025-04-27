@@ -374,7 +374,7 @@ In addition to changes in the tests, the implementation debugging happened with 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Client implementation, API modification & implementation, test modification, writing this wiki entry|Jere Jacklin|25 hours| 
-|||| 
+|Deployment configuration & deployment testing|Joni Kemppainen|10 hours| 
 |||| 
 |||| 
 |||| 
