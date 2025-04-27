@@ -117,6 +117,7 @@ Provide a use case diagram of your application. For each case, specify which is 
 ![](https://github.com/vailunka/PWP_EMS/blob/main/image/ems_client_diagram.png)
 
 In our system, all the user-related resources require user API keys to function. This ensures that only the correct user can modify the user's information or delete the user etc. An user can create as many events as they please, but only the organizer can modify and delete the created events. Events are visible to everyone by default and everyone can see the events. Users can participate and remove their participations from events. Currently everyone is able to see the users participating in an event since the API currently does not support only showing the participants to the organizer. This could be implemented if needed (user participations most likely shouldn't be public if an user does not explicitly want to make it public). As seen in the diagram, an admin can get information about all the users in the system. Admin should be able to perform everything an user does but currently our system doesn't have the support implemented for this functionality.
+
 ---
 
 
