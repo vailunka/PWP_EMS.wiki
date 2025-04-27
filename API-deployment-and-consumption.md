@@ -113,6 +113,10 @@ Provide a use case diagram of your application. For each case, specify which is 
 
 :pencil2: *Draw your diagram here including a discussion of use cases*
 
+
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/ems_client_diagram.png)
+
+In our system, all the user-related resources require user API keys to function. This ensures that only the correct user can modify the user's information or delete the user etc. An user can create as many events as they please, but only the organizer can modify and delete the created events. Events are visible to everyone by default and everyone can see the events. Users can participate and remove their participations from events. Currently everyone is able to see the users participating in an event since the API currently does not support only showing the participants to the organizer. This could be implemented if needed (user participations most likely shouldn't be public if an user does not explicitly want to make it public). As seen in the diagram, an admin can get information about all the users in the system. Admin should be able to perform everything an user does but currently our system doesn't have the support implemented for this functionality.
 ---
 
 
@@ -359,12 +363,16 @@ You must deploy the Wep API in environment similar to the one proposed in Exerci
 
 :pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 
+Since caching and authentication (user & admin) was added in this deliverable, it created many difficulties with the previous implementation. All of the tests required some changes due to authentication. The `user_and_event_tests.py` was modified with the help of AI cut short the time of debugging tests that require authentication. Note that the tests do not use the client and the correct way to test the system would be to send commands through the client and not directly to the API.
+
+In addition to changes in the tests, the implementation debugging happened with the help of AI. There were some difficulties with authentication once again and using AI for that helped cut short the time required.
+
 ---
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
+|Client implementation, API modification & implementation, test modification, writing this wiki entry|Jere Jacklin|25 hours| 
 |||| 
 |||| 
 |||| 
