@@ -67,7 +67,9 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: For client more of designing how to present things(it is functional but not pretty :D)
+:pencil2: For client more of designing how to present things(it is functional but not pretty :D) Maybe running it with html and Javascript or with some framework but I had enough on my plate so did not have time to do it. 
+
+On API side I think it implements all of the resources what we expected maybe creating more resources for better API but i think it does the what it supposed to do it.
 
 ---
 
