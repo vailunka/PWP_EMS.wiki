@@ -47,7 +47,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 
 
 
-:pencil2: *Write the name of the student that wrote this section*
+:pencil2: Tommi Jokinen
 
 ---
 ## Future Work
@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: I would try to flesh out the characteristics that the events has more. Like giving them more attributes and more customisability. Better user authentication and the better overall usability of the api. This course was not a front end course so that part is a little lacking from a final product.
 
 ---
 
@@ -87,7 +87,8 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: Because this course was not a priority number one on this period, I would allocate much more time for it. This course being a non mandatory course ate up a little motivation and allocated time because of mandatory courses. I would try to do the course with much more time in my hands so I could spend time actually reading about the courses subject from elsewhere than just Lovelace. 
+I would also try to do tasks in the group project a little more interchangably because we assigned tasks among our group so some aspects of the project was left a little vague for me. I would also use a lot more time planning the work than I actually did. A well planned project is already half done.
 
 ---
 
@@ -108,7 +109,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: I had most difficulties with the getting a working URL for our deployed API. It really turned out tobe really easy in the end but I struggled with it the most. I found making the tests and the actual API quite easy because the framework is quite easy to understand.
 
 ---
 
@@ -128,7 +129,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: I think the course is really good as it is. Because it is a project course, it comes with its own scheduling challenges but I think you handled them well. I would have liked more emphasis on the exercises but they were good too.
 
 ---
 
@@ -136,14 +137,14 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
+:pencil: I have used AI during this course mainly to detect bugs in my code and to identify reasons why my implementation is not working.
 
 ---
 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
+|Writing reflection|1 hour|| 
 |||| 
 |||| 
 |||| 
