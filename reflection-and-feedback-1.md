@@ -67,7 +67,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 
 
-:pencil2: *Write here your text*
+:pencil2: For client more of designing how to present things(it is functional but not pretty :D)
 
 ---
 
