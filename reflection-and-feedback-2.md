@@ -45,9 +45,7 @@ You can get a maximum of 5 points after completing the Analysis and Reflection s
 ## Student name
 ---
 
-
-
-:pencil2: *Write the name of the student that wrote this section*
+Jere Jacklin
 
 ---
 ## Future Work
@@ -66,8 +64,10 @@ Explain how you would improve your RESTful API and your client application. Try 
 ---
 
 
+On the API side I am not sure if there is anything that needs to be added at the moment. It has all the functionalities that we had thought of having there. On the client itself, there could be some more extra functionalities. Currently it basically implements all the API resources and just a couple of extra features such as fetching the admin key and user login/logout possibilities. Realistically, a map integration could be also added or a redirection functionality to the location of the event. Also some methods of adding some sort of "interested" opportunity to mark an event somewhere to easiliy find it if the user wants to attend the event at some point before making the decision. Our client is kind of a barebones-version of what it could have been but that is to be expected with the amount of time each one of us was able to allocate for this course amidst the busy semesters.
 
-:pencil2: *Write here your text*
+I would also implement the GUI in a browser instead of a local instance created with tkinter. Maybe also some sort of a framework could have been used to make the GUI more graphically pleasing.
+
 
 ---
 
@@ -86,8 +86,7 @@ Discuss in this section the things that you would have done differently if you s
 
 ---
 
-
-:pencil2: *Write here your text*
+I would probably spend more time designing the whole system before starting to work on it. Thinking about the functionalities we want to create to eliminate redundancy. I would also implement authentication earlier than in the last deadline to reduce the amount of things that need to be modified to fit the changes. I would probably plan the GUI beforehand also and look into with what tools it could be implemented with. I personally don't really have any experience in working with GUIs so it would have been a good learning opportunity to put some more time into that too.
 
 ---
 
@@ -108,7 +107,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+The main difficulties for me definitely was adding the authentication along with modifying the API to fit the changes and implementing the client. I needed to be wary of all the different situations and modifications that could have unintentional effects on the whole system and possibly even breaking the whole system. It was also very laborous to create the client since we have quite many resources and functionalities that needed to be created in order to handle all required functionalities. Even with AI to help me, I just decided that it was easier to create the client completely by myself without the help of AI because with that I knew all the time how the system should function and where the problems could be if I were to encounter some.
+
+We should also have been more precise in dividing work to each member so that we could have had clear boundaries on who does what and the project would have came together more smoothly. It most likely would have also helped with time management.
 
 ---
 
@@ -128,7 +129,9 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+Thanks to this course, I was able to gain a good understanding of how to implement an API and how HTTP requests should function and how they should be used. I feel like the course was enjoyable and it covered many important areas of (RESTful) API implementation and I am able to use the things I have learned during this course if I am to create my own API in the future.
+
+For improvement ideas, maybe the emailing required for the Decryptify and Certified API User tasks could somehow be changed. It doesn't really seem efficient for each student to individually send an email requesting certificate.
 
 ---
 
@@ -143,8 +146,5 @@ Make sincere comments about the course. How this course could be improved? What 
 ## Resources allocation
 |**Task** |**Estimated time**|
 |:------: |:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Writing this entry|1h|| 
+
