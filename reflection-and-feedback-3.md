@@ -135,7 +135,6 @@ The overall quality of the course was good and the exercises matched the topics 
 
 ---
 
-:pencil: If you have use AI during this deliverable, explain what tool/s you have used and how. 
 I mostly used ChatGPT for fixing bugs in the implementation phase and as help during the deployment phase. 
 
 ---
