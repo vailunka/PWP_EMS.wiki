@@ -89,7 +89,7 @@ Discuss in this section the things that you would have done differently if you s
 ---
 
 
-:pencil2: *Write here your text*
+:pencil2: I think once again designing and actually planning the project would have save a lot of time. Also planning what certain resources should do and return instead of fixing it later would have saved some time. Also better time management and sharing resources.
 
 ---
 
@@ -110,7 +110,7 @@ Comment where you encountered the main difficulties while doing your project wor
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: With GUI I had most difficulties because I had never done anything frontend stuff. So I decided to do it with python because it was most easiest for me. Also writing test because we divided work so that some people did the API and other did the test so if I had done some of API and test for it would have been more easier to do it.
 
 ---
 
@@ -130,7 +130,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: Exercises were lot of work and add project to that it took some time for me. But I think it is good course maybe some instruction and more clearer explaining for some consept would have been better.
 
 ---
 
@@ -144,7 +144,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ## Resources allocation
 |**Task** |**Estimated time**|
-|:------: |:----------------:|
+|Writing reflection and feedback |30 min|
 |||| 
 |||| 
 |||| 
