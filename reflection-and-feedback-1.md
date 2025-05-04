@@ -144,7 +144,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ## Resources allocation
 |**Task** |**Estimated time**|
-|Writing reflection and feedback |30 min|
+|**Writing reflection and feedback** |**30 min**|
 |||| 
 |||| 
 |||| 
