@@ -183,7 +183,7 @@ The purpose of this task is to get more familiar with what an API is. This will 
 :pencil2: *Write your text here*
 
 Eventbrite is a similar API that what we are doing this project. It can be justified as CRUD REST API. The core operations performed by the API revolve around creating, reading, updating, and deleting event data, which is the essence of CRUD operations. On the platform, the users can:
-- Create events,
+- Create events
 - View information about the events, such as ticket availability, location, and when the events are being held
 - Update information related to the events. E.g the information related to the event
 - Delete events
