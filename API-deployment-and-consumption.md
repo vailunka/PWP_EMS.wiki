@@ -225,6 +225,17 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/login.jpg)
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/register.jpg)
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/dashboard.jpg)
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/all_events.jpg)
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/events.jpg)
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/profile.jpg)
+
+
+
+
+
 
 ---
 
