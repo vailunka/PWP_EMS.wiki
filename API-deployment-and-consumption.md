@@ -413,6 +413,9 @@ Since caching and authentication (user & admin) was added in this deliverable, i
 
 In addition to changes in the tests, the implementation debugging happened with the help of AI. There were some difficulties with authentication once again and using AI for that helped cut short the time required. AI was also used for debugging some problems with the Rahti deployment.
 
+
+Working with GUI used some help of AI to help and understand how to build it.
+
 ---
 
 ## Resources allocation
@@ -421,5 +424,5 @@ In addition to changes in the tests, the implementation debugging happened with 
 |Client implementation, API modification & implementation, test modification, writing this wiki entry|Jere Jacklin|25 hours| 
 |Deployment configuration & testing & routing, Docker image writing, |Joni Kemppainen|15 hours| 
 |Deployment creation & configuration & routing & testing, Dockerfile and .yaml writing|Tommi Jokinen|15 hours| 
-|||| 
+|GUI, Documenting, writing this wiki entry|Ville Ailunka|20 hours| 
 |||| 
