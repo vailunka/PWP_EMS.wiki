@@ -139,6 +139,7 @@ You must also state what is the functionality provided by the RESTful API used b
 
 :pencil2: *Add your diagrams here*
 **User Management**
+
 Create user (POST /api/users/)
 
 Get user profile (GET /api/users/<username>/)
@@ -150,6 +151,7 @@ Delete user (DELETE /api/users/<username>/)
 List all users (GET /api/users/)
 
 **Event Management**
+
 Create event for a user (POST /api/users/<username>/events/)
 
 Get all events (GET /api/events/)
@@ -161,6 +163,7 @@ Update event (PUT /api/users/<username>/events/<event_name>/)
 Delete event (DELETE /api/users/<username>/events/<event_name>/)
 
 **Event Participation**
+
 Attend an event (POST /api/events/<event_name>/participants/<username>/)
 
 Leave an event (DELETE /api/events/<event_name>/participants/<username>/)
