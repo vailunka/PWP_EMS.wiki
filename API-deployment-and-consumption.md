@@ -172,6 +172,7 @@ Attend an event (POST /api/events/<event_name>/participants/<username>/)
 Leave an event (DELETE /api/events/<event_name>/participants/<username>/)
 
 Get events a user organizes or attends (GET /api/users/<username>/events/)
+
 ---
 
 ### Screen workflow
@@ -191,7 +192,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 ---
 
 :pencil2: *Add your diagrams here*
-![](https://github.com/vailunka/PWP_EMS/blob/main/image/screen_workflow.png)
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/screen_workflow2.png)
 ## Client implementation
 
 <details>
