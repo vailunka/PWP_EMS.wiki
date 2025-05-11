@@ -138,6 +138,9 @@ You must also state what is the functionality provided by the RESTful API used b
 ---
 
 :pencil2: *Add your diagrams here*
+
+![](https://github.com/vailunka/PWP_EMS/blob/main/image/screen_workflow1.png)
+
 **User Management**
 
 Create user (POST /api/users/)
