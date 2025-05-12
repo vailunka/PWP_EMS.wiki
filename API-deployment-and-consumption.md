@@ -344,7 +344,8 @@ You must provide an architecture diagram of the system ready for production depl
 
 ---
 
-:pencil2: *Add your diagram here*
+![kuva](https://github.com/user-attachments/assets/1263eceb-6ea7-4320-8e67-ec91af16985e)
+
 
 ---
 
