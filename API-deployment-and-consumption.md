@@ -423,6 +423,6 @@ Working with GUI used some help of AI to help and understand how to build it.
 |:------: |:----------:|:----------------:|
 |Client implementation, API modification & implementation, test modification, writing this wiki entry|Jere Jacklin|25 hours| 
 |Deployment configuration & testing & routing, Docker image writing, |Joni Kemppainen|15 hours| 
-|Deployment creation & configuration & routing & testing, Dockerfile and .yaml writing|Tommi Jokinen|15 hours| 
+|Deployment creation & configuration & routing & testing, Dockerfile and deployment YAML writing, wiki writing|Tommi Jokinen|19 hours| 
 |GUI, Documenting, writing this wiki entry|Ville Ailunka|20 hours| 
 |||| 
