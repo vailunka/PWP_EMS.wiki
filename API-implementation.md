@@ -58,9 +58,11 @@ A list of all resourcess. Each resource should include its URL, a short descript
 |:-------------------: |:------------:|:--------------------:|:--------------------:|:-----------:|
 |User Item             |  /api/<user:user>/", "/api/users/<user:user>/"|Return user, create and delete user|GET, PUT, DELETE|             |
 |User Collection       |/api/users/|Return all the users |GET, POST|             |
-|User Events           | "/api/users/<user:user>/events/"|Return users attended or organized events|GET                     |             |
+|User Events           | "/api/users/<user:user>/events/"|Return users attended or organized events|GET, POST                    |             |
+|User Event Item | "/api/users/<user:user>/events/<event:event>/" | Modifies and deletes events created by user | PUT, DELETE |
 |Event Item            |/api/events/<event:event>/|Creating events|GET, PUT, DELETE|             |
-|Event Collection      |/api/events/|Return all the events|GET, POST |             |
+|Event Collection      |/api/events/|Return all the events|GET |             |
+|Event Participants | "/api/events/<event:event>/participants/<user:user>/" |  Handles adding/removing users from event participants |POST, DELETE |
 ---
 
 ## Basic implementation
@@ -244,6 +246,8 @@ Explain your authentication scheme here. Describe the authentication requirement
 ---
 
 :pencil2: *Write your text here*
+
+Authentication is required for user-related operations and getting a list of all the users requires an admin API key. The user-related api keys are sent as headers when creating an user. The admin api key is not used in the implementation with the deployment since we did not have time to implement secure distribution of keys. Locally, API keys are stored in Python's keyring and fetched from there.
 
 ---
 
